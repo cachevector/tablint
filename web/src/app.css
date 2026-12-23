@@ -201,5 +201,5 @@ p {
   display: inline-block;
   aspect-ratio: 1;
   background-color: var(--text-primary);
-  mask: url('/favicon.svg') center / contain no-repeat;
+  mask: url('/favicon.svg?v=3443246') center / contain no-repeat;
 }
