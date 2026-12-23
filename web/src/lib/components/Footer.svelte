@@ -8,7 +8,7 @@
     <div class="grid">
       <div class="brand">
         <a href="/" class="brand-link" aria-label="Tablint home">
-          <img src="/favicon.svg" width="26" height="26" alt="" />
+          <span class="tablint-mark" style:width="26px" aria-hidden="true"></span>
           <span>Tablint</span>
         </a>
         <p class="tagline">Dataset profiler &amp; debugger for machine learning.</p>

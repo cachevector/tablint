@@ -11,7 +11,7 @@
     <span class="sep" aria-hidden="true">/</span>
   {/if}
   <a href="/" class="product" aria-label="Tablint home">
-    <img src="/favicon.svg" alt="" width={size} height={size} />
+    <span class="tablint-mark" style:width="{size}px" aria-hidden="true"></span>
     <span class="product-name">Tablint</span>
   </a>
 </div>

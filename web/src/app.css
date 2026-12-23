@@ -1,6 +1,6 @@
 /* ============================================
    Tablint — built on the CacheVector design tokens (static/cv.css).
-   Tablint only swaps the accent: gruvbox purple, matching the logo.
+   Tablint only swaps the accent: gruvbox purple.
    ============================================ */
 
 :root {
@@ -194,4 +194,12 @@ p {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* Follow the site's theme even when it overrides the system preference. */
+.tablint-mark {
+  display: inline-block;
+  aspect-ratio: 1;
+  background-color: var(--text-primary);
+  mask: url('/favicon.svg') center / contain no-repeat;
 }
